@@ -150,6 +150,7 @@ The key terms we learned were:
 - **API**: The “hidden” portion of a website that is meant for computer consumption
 - **Client**: A program that exchanges data with a server through an API
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 2: API Protocols
@@ -304,6 +305,7 @@ The goal of this chapter was to give you a basic understanding of HTTP. The key 
 
 Throughout the rest of the course, we will revisit these fundamentals as we discover how APIs rely on them to deliver power and flexibility.
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 3: API Types and Formats
@@ -412,6 +414,7 @@ The key terms we learned were:
 - **Associative array:** A nested object
 - **XML**: Extensible Markup Language
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 4: API Authentication, Part 1 (Basic vs. Key)
@@ -489,6 +492,7 @@ The key terms we learned were:
 - **API key auth:** Scheme that uses a unique key for credentials
 - **Authorization header:** The HTTP header used to hold credentials
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 5: API Authentication, Part 2 (OAuth)
@@ -612,6 +616,7 @@ The key terms we learned were:
 - **Access token**: A secret code that the client obtains upon successfully completing the OAuth process
 - **Scope:** Permissions that determine what access the client has to the user’s data
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 6: API Design
@@ -757,6 +762,7 @@ In this chapter, we learned how to design a REST API. We showed the basic functi
 - **Query parameters**: A key-value pair found in the query string (topping=cheese)
 - **Pagination**: Process of splitting up results into manageable chunks
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 7: Real-Time API Communication
@@ -907,6 +913,7 @@ The key terms we learned were:
 - **Webhooks**: When the client gives the server a callback URL, so the server can post updates in real time
 - **Subscription webhooks**: Informal name for solutions that make setting up webhooks automatic
 
+[↑ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Chapter 8: API Implementation
@@ -1015,3 +1022,5 @@ Think about ways you might be able to use an API in your working life. To get th
 - You need some quick stats from a SaaS (aoftware as a aervice) application you use. Firing up an HTTP client to make a few requests could be a fast way to get the information you need.
 - You have a labor-intensive task that needs to get done and there isn’t time to have a developer friend lend a hand. Grabbing a client library and creating a quick program could be a big timesaver.
 - You really want to move data between two internal apps on a continual basis, but you don’t have the resources to build a client for each app from scratch, nor a good place to run that code. Using the Zapier Developer Platform could be a low-cost way to get the applications connected.
+
+[↑ Back to Table of Contents](#table-of-contents)
