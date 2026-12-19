@@ -83,7 +83,7 @@ Complete single-page study guide covering API fundamentals, HTTP protocols, data
 
 ## Chapter 1: API Introduction
 
-*Source: [Chapter 1 API introduction.md](./Chapter%201%20API%20introduction.md) · [Original Guide](https://zapier.com/resources/guides/apis/introduction)*
+*Source: [Chapter 1 API introduction.md](./doc/Chapter%201%20API%20introduction.md) · [Original Guide](https://zapier.com/resources/guides/apis/introduction)*
 
 ### What is an API?
 
@@ -155,7 +155,7 @@ The key terms we learned were:
 
 ## Chapter 2: API Protocols
 
-*Source: [Chapter 2 API protocols.md](./Chapter%202%20API%20protocols.md)*
+*Source: [Chapter 2 API protocols.md](./doc/Chapter%202%20API%20protocols.md)*
 
 ### API Protocol Rules
 
@@ -310,7 +310,7 @@ Throughout the rest of the course, we will revisit these fundamentals as we disc
 
 ## Chapter 3: API Types and Formats
 
-*Source: [Chapter 3 API types and formats.md](./Chapter%203%20API%20types%20and%20formats.md)*
+*Source: [Chapter 3 API types and formats.md](./doc/Chapter%203%20API%20types%20and%20formats.md)*
 
 ### The Four Types of APIs
 
@@ -419,7 +419,7 @@ The key terms we learned were:
 
 ## Chapter 4: API Authentication, Part 1 (Basic vs. Key)
 
-*Source: [Chapter 4 API authentication, part 1 (basic vs. key).md](./Chapter%204%20API%20authentication%2C%20part%201%20%28basic%20vs.%20key%29.md)*
+*Source: [Chapter 4 API authentication, part 1 (basic vs. key).md](./doc/Chapter%204%20API%20authentication%2C%20part%201%20%28basic%20vs.%20key%29.md)*
 
 ### What is API Authentication?
 
@@ -497,7 +497,7 @@ The key terms we learned were:
 
 ## Chapter 5: API Authentication, Part 2 (OAuth)
 
-*Source: [Chapter 5 API authentication, part 2 (OAuth).md](./Chapter%205%20API%20authentication%2C%20part%202%20%28OAuth%29.md)*
+*Source: [Chapter 5 API authentication, part 2 (OAuth).md](./doc/Chapter%205%20API%20authentication%2C%20part%202%20%28OAuth%29.md)*
 
 ### Authentication vs. Authorization
 
@@ -621,7 +621,7 @@ The key terms we learned were:
 
 ## Chapter 6: API Design
 
-*Source: [Chapter 6 API design.md](./Chapter%206%20API%20design.md)*
+*Source: [Chapter 6 API design.md](./doc/Chapter%206%20API%20design.md)*
 
 ### REST vs. SOAP
 
@@ -767,7 +767,7 @@ In this chapter, we learned how to design a REST API. We showed the basic functi
 
 ## Chapter 7: Real-Time API Communication
 
-*Source: [Chapter 7 Real-time API communication.md](./Chapter%207%20Real-time%20API%20communication.md)*
+*Source: [Chapter 7 Real-time API communication.md](./doc/Chapter%207%20Real-time%20API%20communication.md)*
 
 ### What is a Real-time API?
 
@@ -918,7 +918,7 @@ The key terms we learned were:
 
 ## Chapter 8: API Implementation
 
-*Source: [Chapter 8 API implementation.md](./Chapter%208%20API%20implementation.md)*
+*Source: [Chapter 8 API implementation.md](./doc/Chapter%208%20API%20implementation.md)*
 
 ### API Documentation
 
