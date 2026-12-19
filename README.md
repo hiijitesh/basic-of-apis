@@ -4,16 +4,80 @@ Complete single-page study guide covering API fundamentals, HTTP protocols, data
 
 ## Table of Contents
 
-| Chapter | Jump to Section | Source File |
-| --- | --- | --- |
-| Chapter 1: API Introduction | [Chapter 1: API Introduction](#chapter-1-api-introduction) | [Chapter 1 API introduction.md](./Chapter%201%20API%20introduction.md) |
-| Chapter 2: API Protocols | [Chapter 2: API Protocols](#chapter-2-api-protocols) | [Chapter 2 API protocols.md](./Chapter%202%20API%20protocols.md) |
-| Chapter 3: API Types and Formats | [Chapter 3: API Types and Formats](#chapter-3-api-types-and-formats) | [Chapter 3 API types and formats.md](./Chapter%203%20API%20types%20and%20formats.md) |
-| Chapter 4: API Authentication, Part 1 (Basic vs. Key) | [Chapter 4: API Authentication, Part 1 (Basic vs. Key)](#chapter-4-api-authentication-part-1-basic-vs-key) | [Chapter 4 API authentication, part 1 (basic vs. key).md](./Chapter%204%20API%20authentication%2C%20part%201%20%28basic%20vs.%20key%29.md) |
-| Chapter 5: API Authentication, Part 2 (OAuth) | [Chapter 5: API Authentication, Part 2 (OAuth)](#chapter-5-api-authentication-part-2-oauth) | [Chapter 5 API authentication, part 2 (OAuth).md](./Chapter%205%20API%20authentication%2C%20part%202%20%28OAuth%29.md) |
-| Chapter 6: API Design | [Chapter 6: API Design](#chapter-6-api-design) | [Chapter 6 API design.md](./Chapter%206%20API%20design.md) |
-| Chapter 7: Real-Time API Communication | [Chapter 7: Real-Time API Communication](#chapter-7-real-time-api-communication) | [Chapter 7 Real-time API communication.md](./Chapter%207%20Real-time%20API%20communication.md) |
-| Chapter 8: API Implementation | [Chapter 8: API Implementation](#chapter-8-api-implementation) | [Chapter 8 API implementation.md](./Chapter%208%20API%20implementation.md) |
+1. [Chapter 1: API Introduction](#chapter-1-api-introduction) ([Chapter 1 API introduction.md](./Chapter%201%20API%20introduction.md))
+   - [What is an API?](#what-is-an-api)
+     - [Servers](#servers)
+   - [How Do APIs Work?](#how-do-apis-work)
+     - [How an API is Used](#how-an-api-is-used)
+     - [Chapter 1 Recap](#chapter-1-recap)
+2. [Chapter 2: API Protocols](#chapter-2-api-protocols) ([Chapter 2 API protocols.md](./Chapter%202%20API%20protocols.md))
+   - [API Protocol Rules](#api-protocol-rules)
+   - [HTTP: The Protocol of the Web](#http-the-protocol-of-the-web)
+   - [HTTP Requests](#http-requests)
+     - [URL](#url)
+     - [Method](#method)
+     - [Headers](#headers)
+     - [Body](#body)
+   - [HTTP Responses](#http-responses)
+   - [How APIs Build on HTTP](#how-apis-build-on-http)
+   - [Chapter 2 Recap](#chapter-2-recap)
+3. [Chapter 3: API Types and Formats](#chapter-3-api-types-and-formats) ([Chapter 3 API types and formats.md](./Chapter%203%20API%20types%20and%20formats.md))
+   - [The Four Types of APIs](#the-four-types-of-apis)
+   - [API Data Formats](#api-data-formats)
+     - [JSON](#json)
+     - [XML](#xml)
+   - [How Different Data Representations Are Communicated in HTTP](#how-different-data-representations-are-communicated-in-http)
+   - [Chapter 3 Recap](#chapter-3-recap)
+4. [Chapter 4: API Authentication, Part 1 (Basic vs. Key)](#chapter-4-api-authentication-part-1-basic-vs-key) ([Chapter 4 API authentication, part 1 (basic vs. key).md](./Chapter%204%20API%20authentication%2C%20part%201%20%28basic%20vs.%20key%29.md))
+   - [What is API Authentication?](#what-is-api-authentication)
+     - [Basic Authentication](#basic-authentication)
+     - [API Key Authentication](#api-key-authentication)
+   - [Chapter 4 Recap](#chapter-4-recap)
+5. [Chapter 5: API Authentication, Part 2 (OAuth)](#chapter-5-api-authentication-part-2-oauth) ([Chapter 5 API authentication, part 2 (OAuth).md](./Chapter%205%20API%20authentication%2C%20part%202%20%28OAuth%29.md))
+   - [Authentication vs. Authorization](#authentication-vs-authorization)
+     - [The Problem with API Authentication](#the-problem-with-api-authentication)
+   - [How OAuth Solves the Problem](#how-oauth-solves-the-problem)
+   - [OAuth 2.0](#oauth-20)
+     - [Step 1: User Tells Client to Connect to server](#step-1-user-tells-client-to-connect-to-server)
+     - [Step 2: Client Directs User to server](#step-2-client-directs-user-to-server)
+     - [Step 3: User Logs in to Server and Grants Client access](#step-3-user-logs-in-to-server-and-grants-client-access)
+     - [Step 4: Server Sends User back to Client, along with code](#step-4-server-sends-user-back-to-client-along-with-code)
+     - [Step 5: Client Exchanges Code and Secret Key for Access token](#step-5-client-exchanges-code-and-secret-key-for-access-token)
+     - [Step 6: Client Fetches Data from server](#step-6-client-fetches-data-from-server)
+     - [Client Refreshes Token (optional)](#client-refreshes-token-optional)
+   - [How OAuth 1.0 is Different](#how-oauth-10-is-different)
+     - [Authorization](#authorization)
+   - [Chapter 5 Recap](#chapter-5-recap)
+6. [Chapter 6: API Design](#chapter-6-api-design) ([Chapter 6 API design.md](./Chapter%206%20API%20design.md))
+   - [REST vs. SOAP](#rest-vs-soap)
+   - [What is API Design?](#what-is-api-design)
+   - [How REST API Works](#how-rest-api-works)
+     - [Step 1: Picking resources](#step-1-picking-resources)
+     - [Step 2: Assigning URLs](#step-2-assigning-urls)
+     - [Step 3: Deciding Client actions](#step-3-deciding-client-actions)
+     - [Step 4: Identifying Data to exchange](#step-4-identifying-data-to-exchange)
+   - [Linking Resources together](#linking-resources-together)
+   - [Searching Data](#searching-data)
+   - [Chapter 6 Recap](#chapter-6-recap)
+7. [Chapter 7: Real-Time API Communication](#chapter-7-real-time-api-communication) ([Chapter 7 Real-time API communication.md](./Chapter%207%20Real-time%20API%20communication.md))
+   - [What is a Real-time API?](#what-is-a-real-time-api)
+     - [Real-time API Examples](#real-time-api-examples)
+   - [Real-time API Integrations](#real-time-api-integrations)
+   - [Client-driven Integration](#client-driven-integration)
+   - [Server-driven Integration](#server-driven-integration)
+     - [Polling](#polling)
+     - [Long polling](#long-polling)
+     - [Webhooks](#webhooks)
+     - [Subscription webhooks](#subscription-webhooks)
+   - [Chapter 7 Recap](#chapter-7-recap)
+8. [Chapter 8: API Implementation](#chapter-8-api-implementation) ([Chapter 8 API implementation.md](./Chapter%208%20API%20implementation.md))
+   - [API Documentation](#api-documentation)
+   - [Testing an API Using HTTP Clients](#testing-an-api-using-http-clients)
+   - [Writing API Client Code](#writing-api-client-code)
+   - [API AI](#api-ai)
+   - [Give Zapier a Try](#give-zapier-a-try)
+   - [Chapter 8 Recap](#chapter-8-recap)
+   - [Ideas for Using APIs at Work](#ideas-for-using-apis-at-work)
 
 ---
 
@@ -471,42 +535,34 @@ Next, we need to give a quick disclaimer. One goal of OAuth 2.0 is to allow busi
 
 With that, here are the steps of OAuth 2.0.
 
-#### **Step 1: User Tells Client to Connect to server**
-
+#### Step 1: User Tells Client to Connect to server
 ![user tells client to connect to server](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827346/Guides/An%20Introduction%20to%20APIs/chapter5-02_v7ktbl.png)
 
 The user kicks off the process by letting the client know they want it to connect to the server. Usually, this is done by clicking a button.
 
-#### **Step 2: Client Directs User to server**
-
+#### Step 2: Client Directs User to server
 The client sends the user over to the server’s website, along with a URL that the server will send the user back to once the user authenticates, called the **callback URL**.
 
 ![callback url](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827432/Guides/An%20Introduction%20to%20APIs/chapter5-03_q2qvei.png)
 
-#### **Step 3: User Logs in to Server and Grants Client access**
-
+#### Step 3: User Logs in to Server and Grants Client access
 ![grant access](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827487/Guides/An%20Introduction%20to%20APIs/chapter5-04_h1v3zo.png)
 
 With their normal username and password, the user authenticates with the server. The server is now certain that one of its own users is requesting that the client be given access to the user’s account and related data.
 
-#### **Step 4: Server Sends User back to Client, along with code**
-
+#### Step 4: Server Sends User back to Client, along with code
 ![server sends user back to client](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827568/Guides/An%20Introduction%20to%20APIs/chapter5-05_gjirat.png)
 
 The server sends the user back to the client (to the callback URL from Step 2). Hidden in the response is a unique **authorization code** for the client.
 
 ![code](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827640/Guides/An%20Introduction%20to%20APIs/chapter5-06_xzdtxb.png)
 
-#### **Step 5: Client Exchanges Code and Secret Key for Access token**
-
-  
-
+#### Step 5: Client Exchanges Code and Secret Key for Access token
 The client takes the authorization code it receives and makes another request to the server. This request includes the client’s **secret key**. When the server sees a valid authorization code and a trusted client secret key, it is certain that the client is who it claims to be and that it is acting on behalf of a real user. The server responds back with an **access token**.
 
 ![access token](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827697/Guides/An%20Introduction%20to%20APIs/chapter5-07_lpsnfx.png)
 
-#### **Step 6: Client Fetches Data from server**
-
+#### Step 6: Client Fetches Data from server
 ![fetches data from server](https://res.cloudinary.com/zapier-media/image/upload/q_auto/f_auto/v1680827761/Guides/An%20Introduction%20to%20APIs/chapter5-08_e08x8u.png)
 
 At this point, the client is free to access the server on the user’s behalf. The access token from Step 6 is essentially another password into the user’s account on the server. The client includes the access token with every request so it can authenticate directly with the server.
@@ -515,10 +571,7 @@ At this point, the client is free to access the server on the user’s behalf. T
 
   
 
-#### **Client Refreshes Token (optional)**
-
-  
-
+#### Client Refreshes Token (optional)
 A feature introduced in OAuth 2 is the option to have access tokens expire. This is helpful in protecting users’ accounts by strengthening security—the faster a token expires, the less time a stolen token might be used maliciously, similar to how a credit card number expires after a certain time. The lifespan of a token is set by the server. APIs in the wild use anything from hours to months. Once the lifespan is reached, the client must ask the server for a new token.
 
 ### How OAuth 1.0 is Different
@@ -630,26 +683,17 @@ For the client to be able to talk pizzas with us, we need to do several things:
 3. Decide what actions the client should be allowed to perform on those resources.
 4. Figure out what pieces of data are required for each action and what format they should be in.
 
-#### **Step 1: Picking resources**
-
-  
-
+#### Step 1: Picking resources
 Picking resources can be a difficult first task. One way to approach the problem is to step through what a typical interaction involves. For our pizza parlor, we probably have a menu. On that menu are pizzas. When a customer wants us to make one of the pizzas for them, they place an order. In this context, menu, pizza, customer, and order all sound like good candidates for resources. Let’s start with order.
 
   
 
-#### **Step 2: Assigning URLs**
-
-  
-
+#### Step 2: Assigning URLs
 The next step is assigning URLs to the resource. There are lots of possibilities, but luckily REST conventions give some guidance. In a typical REST API, a resource will have two URL patterns assigned to it. The first is the plural of the resource name, like `/orders`. The second is the plural of the resource name plus a unique identifier to specify a single resource, like `/orders/<order_id>`, where <order_id> is the unique identifier for an order. These two URL patterns make up the first endpoints that our API will support. These are called endpoints simply because they go at the end of the URL, as in `http://example.com/<endpoint_goes_here>`.
 
   
 
-#### **Step 3: Deciding Client actions**
-
-  
-
+#### Step 3: Deciding Client actions
 Now that we picked our resource and assigned it URLs, we need to decide what actions the client can perform. Following REST conventions, we say that the plural endpoint (`/orders`) is for listing existing orders and creating new ones. The plural with a unique identifier endpoint (`/orders/<order_id>`) is for retrieving, updating, or canceling a specific order. The client tells the server which action to perform by passing the appropriate HTTP verb (GET, POST, PUT or DELETE) in the request.
 
 |HTTP verb|Endpoint|Action|
@@ -661,10 +705,7 @@ Now that we picked our resource and assigned it URLs, we need to decide what act
 |PUT|/orders/1|Update order #1|
 |DELETE|/orders/1|Cancel order #1|
 
-#### **Step 4: Identifying Data to exchange**
-
-  
-
+#### Step 4: Identifying Data to exchange
 With the actions for our order endpoints fleshed out, the final step is to decide what data needs to be exchanged between the client and the server. Borrowing from our pizza parlor example in Chapter 3, we can say that an order needs a crust and toppings. We also need to select a data format that the client and server can use to pass this information back and forth. XML and JSON are both good choices, but for readability sake, we’ll go with JSON.
 
   
@@ -779,10 +820,7 @@ Solving this type of problem is where we utilize the second category of integrat
 
   
 
-#### **Polling**
-
-  
-
+#### Polling
 When the client is the only one who can make requests, the simplest solution to keep it up-to-date with the server is for the client to simply ask the server for updates. This can be accomplished by repeatedly requesting the same resource, a technique known as polling.
 
   
@@ -799,10 +837,7 @@ Of course, there is one big flaw with this solution. It is terribly inefficient.
 
   
 
-#### **Long polling**
-
-  
-
+#### Long polling
 If requests were free, then nobody would care about efficiency and everyone could just use polling. Unfortunately, handling requests comes at a cost. For an API to handle more requests, it needs to utilize more servers, which costs more money. Scale this cumbersome situation up to Google- or Facebook-sized proportions, and you’re paying a lot for inefficiency. Hence, lots of effort has been put into optimizing the way the client can receive updates from the server.
 
   
@@ -823,10 +858,7 @@ As resourceful as long polling is, it too has some drawbacks. We’ll skip the t
 
   
 
-#### **Webhooks**
-
-  
-
+#### Webhooks
 With polling ruled out, some innovative software developers thought, “if all our trouble is because the client is the only one making requests, why not remove that rule?” So they did. The result was [**webhooks**](https://zapier.com/blog/what-are-webhooks/), a technique where the client both makes requests and listens for them, allowing the server to easily push updates to it.
 
   
@@ -847,8 +879,7 @@ This solution is excellent. Changes happening on the server are sent instantly t
 
   
 
-#### **Subscription webhooks**
-
+#### Subscription webhooks
 Building on the [idea of webhooks](https://zapier.com/blog/webhook-vs-api/), there have been a variety of solutions that aim to make the setup process dynamic and not require a person to manually enter a callback URL on the server. You might hear names like HTTP Subscriptions Specification, Restful Webhooks, REST Hooks, and PubSubHubbub. What all of these solutions try to do is define a subscription process, where the client can tell the server what events it is interested in and what callback URL to send updates to.
 
   
